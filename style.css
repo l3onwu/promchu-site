@@ -1,0 +1,51 @@
+/* Promchu site: same quiet black/white as the app, always light. System fonts only, no external requests. */
+:root {
+  --bg: #ffffff;
+  --surface: #f6f5f2;
+  --line: #e7e4df;
+  --ink: #1c1b1a;
+  --ink-2: #6b6762;
+  --ink-3: #9a958e;
+  --font: -apple-system, BlinkMacSystemFont, "Helvetica Neue", Arial, sans-serif;
+  --mono: ui-monospace, "SF Mono", Menlo, monospace;
+  color-scheme: light;
+}
+
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--ink);
+  font: 16px/1.6 var(--font);
+  -webkit-font-smoothing: antialiased;
+  padding-left: max(20px, env(safe-area-inset-left));
+  padding-right: max(20px, env(safe-area-inset-right));
+}
+.wrap { max-width: 680px; margin: 0 auto; padding-block: 48px 72px; }
+
+nav { display: flex; align-items: center; gap: 12px; margin-bottom: 48px; }
+nav a.brand { display: flex; align-items: center; gap: 10px; color: var(--ink); text-decoration: none; font-weight: 600; margin-right: auto; }
+nav a.brand img { width: 32px; height: 32px; }
+nav a { color: var(--ink-2); text-decoration: none; font-size: 14px; }
+nav a:hover, nav a[aria-current="page"] { color: var(--ink); }
+
+h1 { font-size: 34px; line-height: 1.15; letter-spacing: -0.02em; margin: 0 0 12px; text-wrap: balance; }
+h2 { font-size: 20px; letter-spacing: -0.01em; margin: 44px 0 10px; }
+h3 { font-size: 16px; margin: 24px 0 4px; }
+p, li { color: var(--ink-2); }
+p.lead { font-size: 18px; margin: 0 0 8px; }
+strong { color: var(--ink); font-weight: 600; }
+a { color: var(--ink); text-underline-offset: 3px; }
+ul { padding-left: 20px; }
+
+.keys { border: 1px solid var(--line); border-radius: 12px; overflow: hidden; margin: 12px 0; }
+.keys table { width: 100%; border-collapse: collapse; font-size: 15px; }
+.keys th { text-align: left; font-size: 12px; font-weight: 500; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); background: var(--surface); padding: 8px 14px; }
+.keys td { padding: 8px 14px; border-top: 1px solid var(--line); color: var(--ink-2); }
+.keys td:first-child { font-family: var(--mono); font-size: 14px; color: var(--ink); white-space: nowrap; width: 40%; }
+
+.contact { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 16px 18px; margin-top: 12px; }
+.contact code { font-family: var(--mono); font-size: 15px; color: var(--ink); user-select: all; }
+
+footer { margin-top: 64px; padding-top: 18px; border-top: 1px solid var(--line); font-size: 13px; color: var(--ink-3); display: flex; gap: 16px; flex-wrap: wrap; }
+footer a { color: var(--ink-3); }
